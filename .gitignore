@@ -1,0 +1,18 @@
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencias o caches locales
+vendor/
+node_modules/
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+
+# Configuraciones locales sensibles si se crean en el futuro
+.env
+config.local.php
